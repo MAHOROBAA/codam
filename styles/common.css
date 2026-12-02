@@ -1,0 +1,56 @@
+/* CODAM design tokens. Source: Figma Colors (Light) and Typography (Mode 1). */
+:root {
+  /* Colors */
+  --codam-color-brand-primary: #7659aa;
+  --codam-color-surface-canvas: #f7f5fa;
+  --codam-color-surface-white: #ffffff;
+  --codam-color-surface-selected: #eee7f7;
+  --codam-color-text-primary: #2a2634;
+  --codam-color-text-secondary: #827b91;
+  --codam-color-text-placeholder: #b4b0bd;
+  --codam-color-border-subtle: #eff1f5;
+  --codam-color-status-required: #c00104;
+  --codam-color-surface-lavender: #e2d5f1;
+  --codam-color-progress-track: #e7e1ed;
+  --codam-color-surface-image-placeholder: #e2e2e2;
+  --codam-color-social-apple-background: #414741;
+  --codam-color-canvas-section: #444444;
+  --codam-color-social-google-blue: #4285f4;
+  --codam-color-status-alert: #ffcd00;
+  --codam-color-neutral-black: #000000;
+  --codam-color-social-naver-green: #5ac467;
+  --codam-color-social-apple-white: #fcfcfc;
+  --codam-color-surface-photo-blue: #d0e0ea;
+  --codam-color-surface-lilac: #e3cffc;
+  --codam-color-surface-input-muted: #f3f3f3;
+  --codam-color-canvas-outline: #9747ff;
+  --codam-color-surface-checklist: #f6f2fb;
+  --codam-color-surface-preview: #f4f1f8;
+  --codam-color-surface-variant-preview: #c7bfd1;
+  --codam-color-shadow-input: rgb(130 123 145 / 0.15);
+  --codam-color-shadow-black-5: rgb(0 0 0 / 0.05);
+  --codam-color-status-disabled: rgb(69.230771% 69.230771% 69.230771%);
+  --color-status-disabled: var(--codam-color-status-disabled);
+
+  /* Typography */
+  --codam-font-size-11: 11px;
+  --codam-font-size-14: 14px;
+  --codam-font-size-16: 16px;
+  --codam-font-size-18: 18px;
+  --codam-font-size-20: 20px;
+  --codam-font-size-22: 22px;
+  --codam-font-size-23: 23px;
+  --codam-font-size-24: 24px;
+  --codam-font-size-26: 26px;
+  --codam-font-size-28: 28px;
+  --codam-font-size-30: 30px;
+  --codam-font-size-32: 32px;
+  --codam-font-size-34: 34px;
+  --codam-font-size-40: 40px;
+  --codam-font-size-66: 66px;
+  --codam-font-size-96: 96px;
+  --codam-font-weight-light: 300;
+  --codam-font-weight-regular: 400;
+  --codam-font-weight-medium: 500;
+  --codam-font-weight-bold: 700;
+}
