@@ -29,8 +29,15 @@
   --codam-color-surface-variant-preview: #c7bfd1;
   --codam-color-shadow-input: rgb(130 123 145 / 0.15);
   --codam-color-shadow-black-5: rgb(0 0 0 / 0.05);
-  --codam-color-status-disabled: rgb(69.230771% 69.230771% 69.230771%);
+  /* MVP handoff: Status/Disabled takes precedence over older Figma variants. */
+  --codam-color-status-disabled: #a39baf;
   --color-status-disabled: var(--codam-color-status-disabled);
+  --codam-radius-control: 20px;
+  --codam-radius-modal: 30px;
+  --codam-radius-photo: 12px;
+  --codam-control-height: 60px;
+  --codam-button-height: 65px;
+  --codam-shadow-input: 0 0 4px var(--codam-color-shadow-input);
 
   /* Typography */
   --codam-font-size-11: 11px;
